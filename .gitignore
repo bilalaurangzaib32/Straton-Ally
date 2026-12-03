@@ -1,0 +1,9 @@
+# IDE / local backups
+.freebuff/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
